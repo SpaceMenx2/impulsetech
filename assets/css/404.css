@@ -1,0 +1,59 @@
+/* Estilos específicos para la página 404 */
+body {
+  background: linear-gradient(to bottom, white, #f8f9fa);
+  overflow-x: hidden;
+}
+
+main {
+  min-height: 100vh;
+  padding: 8rem 2rem 4rem; /* Compensar el navbar fijo */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.error-code {
+  font-size: 8rem;
+  font-weight: 800;
+  color: #3498db;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+  letter-spacing: -3px;
+}
+
+.error-message {
+  font-size: 1.5rem;
+  color: #2c3e50;
+  margin-bottom: 2rem;
+  font-weight: 500;
+}
+
+.error-sub {
+  color: #7f8c8d;
+  margin-bottom: 2.5rem;
+  font-size: 1.1rem;
+}
+
+.btn-back {
+  padding: 1.2rem 2.5rem;
+  background: linear-gradient(45deg, #3498db, #2980b9);
+  color: white;
+  text-decoration: none;
+  border-radius: 50px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.btn-back:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
