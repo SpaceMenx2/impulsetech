@@ -16,6 +16,11 @@ main {
   margin: 0 auto;
 }
 
+.name {
+  text-decoration: none;
+  color: inherit;
+}
+
 .error-code {
   font-size: 8rem;
   font-weight: 800;

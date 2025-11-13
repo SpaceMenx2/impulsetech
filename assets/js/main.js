@@ -1,8 +1,16 @@
+const isRootPath = window.location.pathname.endsWith("/") || window.location.pathname.endsWith("/index.html") || window.location.pathname.endsWith("");
+const hasHash = window.location.hash && window.location.hash !== "#";
+
 document.addEventListener("DOMContentLoaded", function () {
+  const curtain = document.getElementById("curtain");
+  if (hasHash && curtain) {
+    curtain.remove();
+  }
   setupTypewriter();
   setupScrollEffect();
   setupCurtainAnimation();
 });
+
 function setupCurtainAnimation() {
   const curtain = document.getElementById("curtain");
   if (!curtain) {
@@ -11,23 +19,6 @@ function setupCurtainAnimation() {
     return;
   }
 
-  // 🔍 Verificar si estamos en la página principal SIN hash
-  const isRootPath =
-    window.location.pathname.endsWith("/") ||
-    window.location.pathname.endsWith("/index.html") ||
-    window.location.pathname.endsWith("");
-
-  const hasHash = window.location.hash && window.location.hash !== "#";
-
-  // ❌ Si NO es la raíz o TIENE hash, eliminar el telón inmediatamente
-  if (!isRootPath || hasHash) {
-    curtain.remove();
-    setupNavigationButtons();
-    initializeAOS();
-    return;
-  }
-
-  // ✅ Solo si es raíz y sin hash: ejecutar animación
   curtain.style.display = "flex";
   setTimeout(() => {
     curtain.classList.add("open");
@@ -93,10 +84,10 @@ function setupScrollEffect() {
     const nav = document.querySelector("nav");
     if (nav) {
       if (window.scrollY > 50) {
-        nav.style.background = "rgba(255, 255, 255, 0.95)";
+        nav.style.background = "rgb(2, 6, 19);";
         nav.style.boxShadow = "0 5px 15px rgba(0, 0, 0, 0.1)";
       } else {
-        nav.style.background = "rgba(255, 255, 255, 0.9)";
+        nav.style.background = "rgb(2, 6, 19);";
         nav.style.boxShadow = "0 2px 10px rgba(0, 0, 0, 0.1)";
       }
     }
